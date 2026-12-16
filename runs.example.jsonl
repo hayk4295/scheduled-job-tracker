@@ -1,0 +1,3 @@
+{"job":"daily-invoice-export","scheduled_for":"2026-12-15T08:00:00+04:00","started_at":"2026-12-15T04:02:00Z","finished_at":"2026-12-15T04:04:00Z","outcome":"ok"}
+{"job":"search-index-build","scheduled_for":"2026-12-15T05:00:00Z","started_at":"2026-12-15T05:13:00Z","finished_at":"2026-12-15T05:18:00Z","outcome":"ok"}
+{"job":"backup-catalog","scheduled_for":"2026-12-15T06:00:00Z","started_at":"2026-12-15T06:04:00Z","finished_at":"2026-12-15T06:08:00Z","outcome":"failed"}

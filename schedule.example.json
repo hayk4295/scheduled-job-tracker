@@ -1,0 +1,9 @@
+{
+  "jobs": [
+    {"name": "daily-invoice-export", "timezone": "Asia/Yerevan", "at": "08:00", "grace_minutes": 5},
+    {"name": "search-index-build", "timezone": "Asia/Yerevan", "at": "09:00", "grace_minutes": 10},
+    {"name": "backup-catalog", "timezone": "Asia/Yerevan", "at": "10:00", "grace_minutes": 15},
+    {"name": "billing-reconciliation", "timezone": "Asia/Yerevan", "at": "10:30", "grace_minutes": 5},
+    {"name": "report-notification", "timezone": "Asia/Yerevan", "at": "11:00", "grace_minutes": 10}
+  ]
+}
